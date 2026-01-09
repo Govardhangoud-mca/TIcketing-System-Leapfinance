@@ -1,0 +1,19 @@
+# Node
+node_modules/
+.next/
+dist/
+.env
+
+# Java / Spring Boot
+target/
+*.log
+*.class
+*.jar
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
